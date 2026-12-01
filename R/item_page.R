@@ -115,7 +115,7 @@ audio_NAFC_page_flex <- function(label,
   )
   if(is.null(get_answer)){
     get_answer <- function(input, ...) {
-      browser()
+      #browser()
       answer <- input$last_btn_pressed
       correct <- EHI::EHI_item_bank[EHI::EHI_item_bank$item_number == label & EHI::EHI_item_bank$usage == "test",]$emotion == answer
 
